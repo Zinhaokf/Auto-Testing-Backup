@@ -1,0 +1,12 @@
+pages\BasePage.class
+tests\SearchTest.class
+pages\ProductsPage.class
+pages\LoginPage.class
+pages\HomePage.class
+tests\BaseTest.class
+tests\LoginTest.class
+tests\ProductTest.class
+pages\SignupPage.class
+tests\RegisterTest.class
+pages\ProductDetailPage.class
+utils\DataReader.class

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [AutomationExercise]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="Register-Login-Logout(failed)" verbose="0">
+    <classes>
+      <class name="tests.LoginTest">
+        <methods>
+          <include name="loginThenLogout" invocation-numbers="0"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- tests.LoginTest -->
+      <class name="tests.RegisterTest">
+        <methods>
+          <include name="registerThenLogout" invocation-numbers="0 1"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- tests.RegisterTest -->
+    </classes>
+  </test> <!-- Register-Login-Logout(failed) -->
+  <test thread-count="5" name="Products-Search(failed)" verbose="0">
+    <classes>
+      <class name="tests.ProductTest">
+        <methods>
+          <include name="allProductsAndDetailsDisplayed"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- tests.ProductTest -->
+      <class name="tests.SearchTest">
+        <methods>
+          <include name="searchReturnsMatchingProducts" invocation-numbers="0 2"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- tests.SearchTest -->
+    </classes>
+  </test> <!-- Products-Search(failed) -->
+</suite> <!-- Failed suite [AutomationExercise] -->

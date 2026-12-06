@@ -1,0 +1,3 @@
+name,email,password,first_name,last_name,address,country,state,city,zipcode,mobile
+Tan Test One,tantest1@example.com,Pass@12345,Tan,Pham,12 Le Loi,Canada,Ontario,Toronto,M5V1A1,0901234567
+Tan Test Two,tantest2@example.com,Pass@54321,Tan,Pham,34 Tran Hung Dao,United States,California,Los Angeles,90001,0912345678
