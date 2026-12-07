@@ -18,7 +18,9 @@ public class LoginTest extends BaseTest {
         return DataReader.toProvider(DataReader.readXls("src/test/resources/data/accounts.xls"));
     }
 
-    @Test(dataProvider = "accountData")
+    @Test(dataProvider = "accountData",
+            description = "Login with existing account then logout",
+            priority = 2)
     public void loginThenLogout(Map<String, String> account) {
         HomePage home = new HomePage(driver).open()
                 .goToLogin()

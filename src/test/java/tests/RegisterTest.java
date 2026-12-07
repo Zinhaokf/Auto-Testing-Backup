@@ -20,7 +20,9 @@ public class RegisterTest extends BaseTest {
         return DataReader.toProvider(DataReader.readCsv("src/test/resources/data/users.csv"));
     }
 
-    @Test(dataProvider = "registerData")
+    @Test(dataProvider = "registerData",
+            description = "Register new user with valid data then logout",
+            priority = 1)
     public void registerThenLogout(Map<String, String> row) {
         Map<String, String> user = new HashMap<>(row);
         user.put("email", uniqueEmail(row.get("email")));

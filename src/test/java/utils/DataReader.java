@@ -1,7 +1,7 @@
 package utils;
 
-import org.apache.poi.hssf.usermodel.HSSFWorkbook;
 import org.apache.poi.ss.usermodel.*;
+import org.apache.poi.ss.util.WorkbookUtil;
 
 import java.io.FileInputStream;
 import java.io.IOException;
@@ -33,7 +33,7 @@ public final class DataReader {
         List<Map<String, String>> rows = new ArrayList<>();
         DataFormatter fmt = new DataFormatter();
         try (FileInputStream in = new FileInputStream(path);
-             Workbook wb = new HSSFWorkbook(in)) {
+             Workbook wb = WorkbookFactory.create(in)) {
             Sheet sheet = wb.getSheetAt(0);
             Row header = sheet.getRow(0);
             for (int r = 1; r <= sheet.getLastRowNum(); r++) {

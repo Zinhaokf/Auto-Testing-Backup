@@ -18,7 +18,9 @@ public class SearchTest extends BaseTest {
         return new Object[][]{{"Tshirt"}, {"Jeans"}, {"Top"}};
     }
 
-    @Test(dataProvider = "keywords")
+    @Test(dataProvider = "keywords",
+            description = "Search products by keyword and verify results",
+            priority = 3)
     public void searchReturnsMatchingProducts(String keyword) {
         ProductsPage products = new HomePage(driver).open()
                 .goToProducts()
